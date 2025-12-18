@@ -1,0 +1,16 @@
+version: "3"
+services:
+  service-db:
+    image: postgres:${DB_VERSION}
+    environment:
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ${DB_NAME}
+    ports:
+      - "${DB_PORT}:${DB_PORT}"
+    volumes:
+      - ./db-data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  db-data:

@@ -1,0 +1,8 @@
+{
+  "*.ts": [
+    "eslint --quiet"
+  ],
+  "*.tsx": [
+    "eslint --quiet"
+  ]
+}
